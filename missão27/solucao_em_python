@@ -1,0 +1,33 @@
+import random
+
+numero = random.randint(10, 30)
+print("O número sorteado é:", numero)
+
+portal1 = False
+portal2 = False
+portal3 = False
+
+if numero %2 == 0:
+    print("Portal 1 aberto! O número é par.")
+    portal1 = True
+else:
+    print("Portal 1 fechado! O número não é par.")
+
+if numero %3 == 0:
+    print("Portal 2 aberto! O número é multiplo de 3.")
+    portal2 = True  
+else:
+    print("Portal 2 fechado! O número não é multiplo de 3.") 
+if numero >10 and numero <30:
+    print("Portal 3 aberto! O numero é maior que 10 e menor que 30.")
+    portal3 = True
+
+else: 
+    print("Portal 3 fechado. O numero não é maior que 10 e menor que 30.")
+
+    if portal1 and portal2 and portal3 == True:
+        print("Parabéns! Você conseguiu abrir os 3 portais e avançar para a próxima fase!")
+
+    else:
+
+     print("Infelizmente, você não conseguiu abrir os 3 portais. Tente novamente!")
